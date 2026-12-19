@@ -1,7 +1,7 @@
-> **This is a private copy** of [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
+> **This is a copy** of [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
 > (Apache-2.0), taken at upstream commit `94b1378` (2026-12-17).
 >
-> **Install from this copy in Claude Code** (after `gh auth login`, the repo is private):
+> **Install from this copy in Claude Code:**
 > ```
 > claude plugin marketplace add nehaanna246/Video-Shot-craft
 > claude plugin install video-shotcraft@neha-shotcraft
