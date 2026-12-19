@@ -1,0 +1,12 @@
+{
+  "name": "neha-shotcraft",
+  "owner": { "name": "nehaanna246", "url": "https://github.com/nehaanna246" },
+  "metadata": { "description": "Private copy of video-shotcraft: cinematic product videos with Remotion, shot cards, the Ink Press template and sound design." },
+  "plugins": [
+    {
+      "name": "video-shotcraft",
+      "source": "./",
+      "description": "Cinematic product videos from web pages and frontend projects with Remotion: 124 shot cards, the Ink Press template, beat sync and sound design."
+    }
+  ]
+}

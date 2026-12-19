@@ -1,0 +1,8 @@
+{
+  "name": "video-shotcraft",
+  "version": "1.0.0",
+  "description": "Cinematic product videos from web pages and frontend projects with Remotion: 124 shot cards, the Ink Press template, beat sync and sound design.",
+  "author": { "name": "Vincent Wei (upstream); private copy by nehaanna246" },
+  "license": "Apache-2.0",
+  "skills": ["./"]
+}
